@@ -128,3 +128,5 @@ pre-recorded.
 - The terminal displays images of the page's canvas, not text characters.
 - Below 20 frames per second, eye movements look slowed down.
 - The mouse is only tracked while it is over the Kitty window.
+
+<img width="640" height="360" alt="preview" src="https://github.com/user-attachments/assets/8eeb815e-ca98-4d21-ae62-8098c4eebbc1" />
